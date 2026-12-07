@@ -15,12 +15,11 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Generate sitemap
-        uses: cicirello/generate-sitemap@v1
-        with:
-          base-url-path: https://12testers14days.pro/
-          include-html: true
+        run: python3 .github/scripts/generate-sitemap.py
 
       - name: Commit sitemap
         run: |
