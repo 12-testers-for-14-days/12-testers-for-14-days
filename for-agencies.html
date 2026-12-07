@@ -72,6 +72,16 @@ a{ -webkit-tap-highlight-color: transparent; }
 .mobile-accordion > summary{ list-style:none; cursor:pointer; }
 .mobile-accordion > summary::-webkit-details-marker{ display:none; }
 .card{ background:#fff; border:1px solid var(--line); border-radius:var(--radius-lg); box-shadow:var(--shadow-card); }
+/* Dark-card fix: .card's white background/border (same specificity, later in the
+   cascade) must not override the dark utility on the Agency Pro card. */
+.card.bg-deep{ background:var(--deep); border:2px solid var(--deep); box-shadow:0 20px 25px -5px rgb(0 0 0/.1), 0 8px 10px -6px rgb(0 0 0/.1); }
+/* Pricing-card layout: equal heights, CTA pinned to the bottom. */
+.card .btn-block{ margin-top:auto; }
+/* Utilities missing from the compiled CSS (used on this page). */
+.bg-paper{ background:var(--paper); }
+.text-mist-dark{ color:#3F4753; }
+.text-mist-soft{ color:var(--mist-soft); }
+.hover\:text-verified-600:hover{ color:var(--verified-dark); }
 .card-soft{ background:var(--paper-soft); border:1px solid var(--line); border-radius:var(--radius-lg); }
 .bg-grid{ background-image: linear-gradient(to right, var(--line-soft) 1px, transparent 1px), linear-gradient(to bottom, var(--line-soft) 1px, transparent 1px); background-size: 40px 40px; }
 .reveal{ opacity:0; transform:translateY(14px); transition:opacity .6s ease, transform .6s ease; }
@@ -189,7 +199,7 @@ a{ -webkit-tap-highlight-color: transparent; }
 
       <div class="grid md:grid-cols-2 gap-8 mt-16 max-w-4xl mx-auto reveal">
         <!-- 3 Apps -->
-        <div class="card p-8 border-2 border-line">
+        <div class="card h-full flex flex-col p-8 border-2 border-line">
           <h3 class="font-display font-bold text-2xl mb-2">Agency Starter</h3>
           <div class="font-display text-4xl font-bold mb-4">$99</div>
           <p class="text-mist text-sm mb-6">Credits for 3 app testing campaigns.</p>
@@ -201,7 +211,7 @@ a{ -webkit-tap-highlight-color: transparent; }
         </div>
 
         <!-- 10 Apps -->
-        <div class="card p-8 border-2 border-deep bg-deep text-white shadow-xl transform sm:scale-105">
+        <div class="card h-full flex flex-col p-8 border-2 border-deep bg-deep text-white shadow-xl transform sm:scale-105">
           <div class="flex justify-between items-start">
             <h3 class="font-display font-bold text-2xl mb-2">Agency Pro</h3>
             <span class="text-[10px] font-bold uppercase tracking-widest bg-verified-500 text-white px-2 py-1 rounded-full">Popular</span>
