@@ -2,7 +2,7 @@
 
 > Independent done-for-you QA testing service that provides 12 real Android testers on physical devices for 14 continuous days, helping developers meet Google Play's closed-testing requirement for new personal developer accounts and apply for production access.
 
-Last updated: 2026-09-28
+Last updated: 2026-12-07
 
 ## Key facts
 - Requirement: personal Google Play developer accounts created after November 13, 2023 must run a closed test with at least 12 testers opted in continuously for 14 days before applying for production access (source: Google Play Console Help, https://support.google.com/googleplay/android-developer/answer/14151465).
@@ -20,4 +20,6 @@ Last updated: 2026-09-28
 - [Pricing](https://12testers14days.pro/pricing)
 - [14-Day Rule Guide](https://12testers14days.pro/guides/google-play-12-testers-14-days-rule/)
 - [Testing Blog](https://12testers14days.pro/blog/)
+- [Production Access Questionnaire Answers](https://12testers14days.pro/blog/production-access-questionnaire-answers/): sample answers for all 10 questions
+- [Paid App Testing](https://12testers14days.pro/blog/paid-app-12-testers-free-redeem-code/): how to get 12 testers for a paid app
 - [Contact](https://12testers14days.pro/contact)
