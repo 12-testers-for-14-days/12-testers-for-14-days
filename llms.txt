@@ -19,5 +19,5 @@ Last updated: 2026-09-28
 - [How it Works](https://12testers14days.pro/how-it-works): full walkthrough
 - [Pricing](https://12testers14days.pro/pricing)
 - [14-Day Rule Guide](https://12testers14days.pro/guides/google-play-12-testers-14-days-rule/)
-- [Testing Blog](https://12testers14days.pro/blog/index/)
+- [Testing Blog](https://12testers14days.pro/blog/)
 - [Contact](https://12testers14days.pro/contact)
