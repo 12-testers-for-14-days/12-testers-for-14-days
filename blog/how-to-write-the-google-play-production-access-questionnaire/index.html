@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Write the Google Play Production Access Questionnaire</title>
+<meta name="description" content="How to write the Google Play production access questionnaire so Google approves your app after the 14-day closed test — with example answers for every question.">
+<link rel="canonical" href="https://12testers14days.pro/blog/how-to-write-the-google-play-production-access-questionnaire/">
+<link rel="alternate" hreflang="en" href="https://12testers14days.pro/blog/how-to-write-the-google-play-production-access-questionnaire/">
+<link rel="alternate" hreflang="x-default" href="https://12testers14days.pro/blog/how-to-write-the-google-play-production-access-questionnaire/">
+<meta property="og:title" content="How to Write the Google Play Production Access Questionnaire">
+<meta property="og:description" content="How to write the Google Play production access questionnaire so Google approves your app after the 14-day closed test — with example answers for every question.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://12testers14days.pro/blog/how-to-write-the-google-play-production-access-questionnaire/">
+<meta property="og:image" content="https://12testers14days.pro/og-image.png">
+<meta property="og:image:alt" content="How to Write the Google Play Production Access Questionnaire">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="12Testers14Days">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Write the Google Play Production Access Questionnaire">
+<meta name="twitter:description" content="How to write the Google Play production access questionnaire so Google approves your app after the 14-day closed test — with example answers for every question.">
+<meta name="twitter:image" content="https://12testers14days.pro/og-image.png">
+<meta name="twitter:image:alt" content="How to Write the Google Play Production Access Questionnaire">
+<link rel="stylesheet" href="/css/tailwind.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{ --paper:#FFFFFF; --paper-soft:#F6F7F9; --ink:#10151C; --mist:#5B6472; --mist-soft:#8A93A1; --line:#E4E7EC; --line-soft:#EEF0F3; --verified:#0E9F6E; --verified-dark:#0B7F58; --verified-soft:#E6F7F0; --flag:#B45309; --flag-soft:#FBF0E4; --deep:#0B1524; --deep-soft:#16233A; --deep-line:#26344C; --radius-sm:8px; --radius-md:12px; --radius-lg:18px; --shadow-card:0 1px 2px rgba(16,21,28,0.04), 0 8px 24px -12px rgba(16,21,28,0.10); --shadow-lift:0 12px 32px -12px rgba(16,21,28,0.22); }
+html{scroll-behavior:smooth;}
+body{ font-family:'Inter',system-ui,sans-serif; color:var(--ink); background:var(--paper); -webkit-font-smoothing:antialiased; }
+.font-display{font-family:'Space Grotesk',sans-serif;}
+.font-mono{font-family:'IBM Plex Mono',monospace;}
+::selection{background:var(--verified-soft); color:var(--verified-dark);}
+a{ -webkit-tap-highlight-color: transparent; }
+:focus-visible{ outline: 2px solid var(--verified); outline-offset: 2px; border-radius: 4px; }
+.eyebrow{ font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:var(--verified-dark); display:inline-flex; align-items:center; gap:8px; }
+.eyebrow .dot{ width:6px;height:6px;border-radius:999px;background:var(--verified); box-shadow:0 0 0 3px var(--verified-soft); }
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; font-weight:600; font-size:14.5px; padding:13px 22px; border-radius:var(--radius-sm); transition:transform .15s ease, background .15s ease, box-shadow .15s ease, border-color .15s ease; white-space:nowrap; }
+.btn-primary{ background:var(--ink); color:#fff; border:1px solid var(--ink); }
+.btn-primary:hover{ background:var(--verified-dark); border-color:var(--verified-dark); transform:translateY(-1px); }
+.btn-accent{ background:var(--verified); color:#fff; border:1px solid var(--verified); box-shadow:0 10px 24px -10px rgba(14,159,110,0.55); }
+.btn-accent:hover{ background:var(--verified-dark); border-color:var(--verified-dark); transform:translateY(-1px); }
+.btn-outline{ background:transparent; color:var(--ink); border:1px solid var(--line); }
+.btn-outline:hover{ border-color:var(--ink); }
+.site-nav{ position:sticky; top:0; z-index:50; background:rgba(255,255,255,0.85); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+.nav-link{ font-size:14.5px; font-weight:500; color:var(--ink); opacity:0.78; transition:opacity .15s ease; }
+.nav-link:hover, .nav-link.active{opacity:1;}
+.card{ background:#fff; border:1px solid var(--line); border-radius:var(--radius-lg); box-shadow:var(--shadow-card); }
+.bg-grid{ background-image: linear-gradient(to right, var(--line-soft) 1px, transparent 1px), linear-gradient(to bottom, var(--line-soft) 1px, transparent 1px); background-size: 40px 40px; }
+.prose h2 { font-family: 'Space Grotesk', sans-serif; font-size: 1.875rem; font-weight: 700; margin-top: 3rem; margin-bottom: 1.25rem; color: var(--ink); }
+.prose h3 { font-family: 'Space Grotesk', sans-serif; font-size: 1.5rem; font-weight: 600; margin-top: 2rem; margin-bottom: 1rem; color: var(--ink); }
+.prose p { margin-bottom: 1.25rem; line-height: 1.75; color: var(--mist); }
+.prose ul { list-style-type: none; padding-left: 0; margin-bottom: 1.5rem; }
+.prose ul li { position: relative; padding-left: 1.75rem; margin-bottom: 0.75rem; color: var(--mist); }
+.prose ul li::before { content: '→'; position: absolute; left: 0; color: var(--verified-dark); font-weight: bold; }
+.prose ol { list-style-type: decimal; padding-left: 1.25rem; margin-bottom: 1.5rem; color: var(--mist); }
+.prose ol li { margin-bottom: 0.75rem; padding-left: 0.5rem; }
+.prose dl { margin-bottom: 1.5rem; }
+.prose dt { font-weight: 700; color: var(--ink); margin-top: 1rem; }
+.prose dd { margin-left: 1.5rem; color: var(--mist); margin-bottom: 0.5rem; }
+.prose table { width: 100%; border-collapse: collapse; margin-bottom: 2rem; }
+.prose th { background-color: var(--paper-soft); border: 1px solid var(--line); padding: 1rem; text-align: left; font-weight: 600; color: var(--ink); }
+.prose td { border: 1px solid var(--line); padding: 1rem; color: var(--mist); }
+.prose a { color: var(--verified-dark); text-decoration: underline; font-weight: 500; }
+.prose a:hover { color: var(--ink); }
+</style>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "How to Write the Google Play Production Access Questionnaire",
+      "description": "How to write the Google Play production access questionnaire so Google approves your app after the 14-day closed test — with example answers for every question.",
+      "author": {
+        "@type": "Organization",
+        "name": "12Testers14Days QA Team"
+      },
+      "@id": "https://12testers14days.pro/blog/how-to-write-the-google-play-production-access-questionnaire/#article",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://12testers14days.pro/blog/how-to-write-the-google-play-production-access-questionnaire/"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://12testers14days.pro/og-image.png",
+        "width": 1200,
+        "height": 630
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "12Testers14Days",
+        "url": "https://12testers14days.pro/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://12testers14days.pro/logo-512.png",
+          "width": 600,
+          "height": 60
+        }
+      },
+      "datePublished": "2026-12-09T08:00:00+00:00",
+      "dateModified": "2026-12-09T08:00:00+00:00",
+      "inLanguage": "en"
+    }
+    </script>
+    
+</head>
+<body class="bg-paper text-ink">
+
+<header class="site-nav">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 h-[72px] flex items-center justify-between">
+    <a href="/" class="flex items-center gap-2.5">
+      <span class="w-8 h-8 rounded-md bg-ink flex items-center justify-center">
+        <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+      </span>
+      <span class="font-display font-semibold text-lg tracking-tight">12Testers<span class="text-verified-500">14Days</span></span>
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-8">
+      <a href="/" class="nav-link">Home</a>
+      <a href="/services" class="nav-link">Services</a>
+      <a href="/how-it-works" class="nav-link">How it Works</a>
+      <a href="/pricing" class="nav-link">Pricing</a>
+      <a href="/blog/" class="nav-link active">Resources</a>
+    </nav>
+
+    <div class="hidden lg:flex items-center gap-3">
+      <a href="/contact" class="nav-link">Contact</a>
+      <a href="/order" class="btn btn-accent btn-sm">Get Testers Now</a>
+    </div>
+  </div>
+</header>
+<main class="py-12 px-5 sm:px-8 bg-paper">
+  <div class="max-w-3xl mx-auto">
+    
+    <!-- Breadcrumbs -->
+    <nav class="text-sm font-mono text-mist-soft mb-8">
+      <a href="/" class="hover:text-ink">Home</a> &gt; <a href="/blog/" class="hover:text-ink">Blog</a> &gt; <span class="text-mist">Production Access Questionnaire</span>
+    </nav>
+    
+    <article class="prose max-w-none">
+      <h1 class="font-display font-bold text-4xl sm:text-5xl mb-6 leading-tight">How to Write the Google Play Production Access Questionnaire</h1>
+
+      <!-- TL;DR Block -->
+      <div class="bg-verified-50 border-l-4 border-verified-500 p-6 mb-10 rounded-r-xl shadow-sm">
+        <h3 class="!mt-0 !mb-2 flex items-center gap-2 text-verified-600">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg> TL;DR
+        </h3>
+        <p class="!mb-0 text-mist-dark text-sm leading-relaxed">The production access questionnaire is the form Google shows after your 14-day closed test. Answer each question with specifics — how you collected feedback, what testers found, and what you changed, with dates and version numbers. Vague one-line answers are the most common reason applications get sent back.</p>
+      </div>
+
+        <h2>What the production access questionnaire is</h2>
+        <p>After your closed test has run for 14 days with at least 12 testers opted in, the "Apply for production" button unlocks in Play Console. Clicking it opens the production access questionnaire — a short form where Google asks how you tested your app, what feedback you collected, and what you changed because of it.</p>
+        <p>This form is the final gate. Reaching 12 testers only unlocks the application; Google still reviews your answers about testing, feedback and readiness before granting production access. A strong test with weak answers can still be refused, and a refused application usually means starting over with a fresh 14-day window if the reason was insufficient testing.</p>
+        <p>The good news is that the questionnaire is predictable. It centres on the same three themes for every developer, and if you keep notes during your test, writing it takes less than an hour.</p>
+
+        <h2>The three questions that decide your application</h2>
+        <p>Google's form asks, in plain language, about three things. Every answer you write should cover one of them with concrete detail.</p>
+
+        <h3>1. How did you collect feedback?</h3>
+        <p>Google wants to know that real testers had a real way to reach you — not that you hope someone emailed you.</p>
+        <p><strong>Bad answer:</strong> "Testers gave feedback."</p>
+        <p><strong>Good answer:</strong> "We collected feedback three ways. Testers used the in-app feedback button, which sent reports to our support inbox. We sent a structured survey on day 7 of the test asking about onboarding, navigation and crashes. And we ran a group chat where testers posted screenshots of anything that looked wrong. Twelve testers submitted feedback, and we replied to every report within 24 hours."</p>
+        <p>Name the channels, say when you used them, and say how many testers responded. A channel nobody used is not a channel.</p>
+
+        <h3>2. What feedback did you receive?</h3>
+        <p>Google wants evidence that testers actually used the app — which means specific bugs and observations, not praise.</p>
+        <p><strong>Bad answer:</strong> "Testers liked the app and found no major problems."</p>
+        <p><strong>Good answer:</strong> "Three testers reported that the checkout button was hidden behind the keyboard on smaller phones. Two testers on Android 11 devices saw the app freeze for several seconds when opening the image gallery. One tester found that the settings screen text was unreadable in dark mode. Testers also asked for a search bar on the home screen, which we did not have."</p>
+        <p>If your honest answer is that testers found nothing, say what you checked — which screens, which devices, which flows — and why you are confident. "No bugs" with no evidence reads as "no testing".</p>
+
+        <h3>3. What changes did you make based on this feedback?</h3>
+        <p>This is the question most developers answer worst, because it needs proof: a version number, a date, and a specific fix.</p>
+        <p><strong>Bad answer:</strong> "We fixed the issues."</p>
+        <p><strong>Good answer:</strong> "On day 9 of the test we pushed version 1.0.3 to the closed track. It moved the checkout button above the keyboard, added a loading indicator to the image gallery, and fixed the dark mode text contrast on the settings screen. We told testers in the group chat and asked them to confirm the fixes, and two testers confirmed the checkout fix on the same day. The home screen search bar is on our roadmap for the next release."</p>
+        <p>Every fix you claim should map to a real build on the closed track. If you fixed nothing, explain why — for example, the feedback was a feature request you have scheduled, not a defect.</p>
+
+        <h2>How to write answers Google trusts</h2>
+        <p>Five rules cover almost every successful application we have seen.</p>
+        <p><strong>Be specific, not general.</strong> "Three testers on Samsung phones" beats "some testers". "Version 1.0.3 on day 9" beats "we updated the app".</p>
+        <p><strong>Use numbers.</strong> How many testers, how many reports, how many days, which version. Numbers are hard to fake and easy to check.</p>
+        <p><strong>Name dates and versions.</strong> The reviewer wants to see that feedback led to a build during the test window, not after it.</p>
+        <p><strong>Describe real channels.</strong> An in-app feedback button, a survey, a group chat, email — name them and say how testers reached them.</p>
+        <p><strong>Show the loop closed.</strong> Feedback, fix, confirmation. If a tester reported a bug and you fixed it, say whether the tester confirmed the fix. That is the strongest signal in the whole form.</p>
+
+        <h2>Five mistakes that get applications rejected</h2>
+        <p><strong>One-word and one-line answers.</strong> "Yes", "via email" and "we fixed it" tell the reviewer nothing. Every answer should be two or three sentences with at least one specific detail.</p>
+        <p><strong>Claiming testers found zero bugs.</strong> A 14-day test with 12 real users and zero findings looks like no one opened the app. If that is genuinely your result, list what you tested and on which devices so the claim is believable.</p>
+        <p><strong>Friends-only testing.</strong> If your only testers were friends and family, say so honestly — but know that Google weighs feedback from strangers far more heavily. Our guide on <a href="/blog/why-friends-and-family-fail-google-play-testing/">why friends and family fail Google Play testing</a> explains why.</p>
+        <p><strong>Generic claims with no evidence.</strong> "We did thorough testing" and "our app is high quality" are opinions. The reviewer wants facts: who, when, what, which version.</p>
+        <p><strong>Applying before the 14 days are complete.</strong> The button only unlocks after the full window, but developers still rush the form. Write your answers while the test is running, not after it ends — your notes will be far better.</p>
+
+        <h2>Before you submit — checklist</h2>
+        <p>Run through this list before you click submit:</p>
+        <ul>
+          <li>Every answer names a specific channel, number, date or version.</li>
+          <li>Every fix you claim maps to a build that was actually pushed to the closed track.</li>
+          <li>You have mentioned at least one real bug testers found — or explained what you checked and why nothing was found.</li>
+          <li>Your answers match your test: 12 or more testers, 14 continuous days, closed track.</li>
+          <li>Someone else has read your answers and can follow them without knowing your app.</li>
+        </ul>
+        <p>For model answers you can adapt to your own test, see our <a href="/blog/production-access-questionnaire-answers/">production access questionnaire answers</a>, and for the wider application our guide on <a href="/blog/how-to-write-a-good-production-access-application/">how to write a good production access application</a>. The official rules behind the test are covered in our <a href="/guides/google-play-12-testers-14-days-rule/">14-day rule guide</a>.</p>
+
+        <h2>Frequently asked questions</h2>
+        <h3>What happens if my application is rejected?</h3>
+        <p>Read the rejection reason closely. If it says insufficient testing, Play Console requires a fresh, uninterrupted 14-day window — there is no partial credit for days already completed. Fix the weakness, run the test again, and reapply with stronger answers.</p>
+        <h3>Do I have to write the questionnaire myself if I hire a testing service?</h3>
+        <p>You submit the application yourself, since it is your developer account. A good testing service hands you the evidence from your test — tester counts, feedback reports, fix confirmations — and templates based on submissions that passed, so you are not writing from a blank page.</p>
+        <h3>How long does the review take?</h3>
+        <p>Google reviews the application after you submit it, and most developers hear back within a few days. Applying even a few hours early, or with vague answers, is a common and avoidable cause of delay or rejection.</p>
+
+      <div class="my-12 p-8 border-2 border-line rounded-2xl bg-papersoft text-center shadow-sm">
+  <h3 class="font-display font-bold text-2xl !mt-0 mb-3">Tired of Console Configurations?</h3>
+  <p class="text-mist mb-6 text-sm">Managing email lists, tracks, and engagement metrics takes time away from coding. Let our professional team handle the testing process end-to-end.</p>
+  <a href="/order" class="btn btn-accent btn-lg shadow-lg">Get 12 Testers for $39</a>
+</div>
+
+      <!-- Author Block -->
+      <div class="flex flex-col sm:flex-row items-center sm:items-start gap-5 p-6 border border-line rounded-xl mt-16 bg-papersoft">
+        <div class="w-16 h-16 rounded-full bg-deep flex items-center justify-center text-white font-bold text-xl flex-shrink-0">QA</div>
+        <div>
+          <h4 class="font-bold text-ink mb-1 !mt-0">Authored by our Lead QA Analyst</h4>
+          <p class="text-sm text-mist leading-relaxed !mb-0">Our QA team tracks every Google Play policy update to bring you accurate, tested advice. Need help launching your app? <a href="/order">Start a testing campaign today.</a></p>
+        </div>
+      </div>
+    </article>
+  </div>
+</main>
+
+<footer class="bg-papersoft border-t border-line pt-20 pb-10 px-5 sm:px-8">
+  <div class="max-w-7xl mx-auto">
+    <div class="grid grid-cols-2 md:grid-cols-5 gap-10 mb-16">
+      <div class="col-span-2">
+        <div class="flex items-center gap-2.5 mb-5">
+          <span class="w-8 h-8 rounded-md bg-ink flex items-center justify-center">
+            <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+          </span>
+          <span class="font-display font-semibold text-lg">12Testers<span class="text-verified-500">14Days</span></span>
+        </div>
+        <p class="text-mist text-sm mb-6 max-w-xs leading-relaxed">The #1 Done-For-You QA testing service designed specifically to help indie developers and agencies pass Google Play's 14-day closed testing requirement.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-4 text-sm font-display tracking-wide">SERVICES</h4>
+        <ul class="space-y-3 text-sm text-mist">
+          <li><a href="/services" class="hover:text-verified-600 transition">Buy 12 Testers</a></li>
+          <li><a href="/pricing" class="hover:text-verified-600 transition">Pricing Plans</a></li>
+          <li><a href="/app-rejected" class="hover:text-verified-600 transition">App Recovery</a></li>
+          <li><a href="/for-agencies" class="hover:text-verified-600 transition">For Agencies</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-4 text-sm font-display tracking-wide">RESOURCES</h4>
+        <ul class="space-y-3 text-sm text-mist">
+          <li><a href="/guides/google-play-12-testers-14-days-rule/" class="hover:text-verified-600 transition">14-Day Rule Guide</a></li>
+          <li><a href="/blog/" class="hover:text-verified-600 transition">Testing Blog</a></li>
+          <li><a href="/how-it-works" class="hover:text-verified-600 transition">How it works</a></li>
+          <li><a href="/contact" class="hover:text-verified-600 transition">Contact Support</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-4 text-sm font-display tracking-wide">LEGAL</h4>
+        <ul class="space-y-3 text-sm text-mist">
+          <li><a href="/terms-of-service" class="hover:text-verified-600 transition">Terms of Service</a></li>
+          <li><a href="/privacy-policy" class="hover:text-verified-600 transition">Privacy Policy</a></li>
+          <li><a href="/refund-policy" class="hover:text-verified-600 transition">Refund Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pt-8 border-t border-line text-center md:flex md:justify-between items-center gap-6">
+      <p class="text-sm text-mist-soft">© 2026 12Testers14Days.pro. All rights reserved.</p>
+      <p class="text-xs text-mist-soft mt-2 md:mt-0 max-w-md md:text-right">Disclaimer: We are an independent QA testing service and are not affiliated, associated, authorized, endorsed by, or in any way officially connected with Google LLC or Google Play.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
