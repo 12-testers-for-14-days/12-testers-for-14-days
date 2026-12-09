@@ -104,6 +104,56 @@ a{ -webkit-tap-highlight-color: transparent; }
       "inLanguage": "en"
     }
     </script>
+
+<!-- Schema.org FAQPage -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What happens if my application is rejected?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Read the rejection reason closely. If it says insufficient testing, Play Console requires a fresh, uninterrupted 14-day window — there is no partial credit for days already completed. Fix the weakness, run the test again, and reapply with stronger answers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I have to write the questionnaire myself if I hire a testing service?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You submit the application yourself, since it is your developer account. A good testing service hands you the evidence from your test — tester counts, feedback reports, fix confirmations — and templates based on submissions that passed, so you are not writing from a blank page."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does the review take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Google states the review usually takes 7 days or less, though it can take longer. A review still in progress is not a rejection — monitor Play Console and your account email, and respond to anything Google asks for. Applying even a few hours early, or with vague answers, is a common and avoidable cause of delay or rejection."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long can each questionnaire answer be?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Keep each answer short — the sample answers in our answers guide are all under 300 characters, and some developers report a limit near that figure. No universal current limit could be verified, so treat the character counter on your own form as the authority."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I say that I used a paid testing service?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Answer truthfully. No published guidance suggests naming a provider affects the outcome, and inventing channels you did not use is the bigger risk. Name the source, then say who set the test scenarios, read the feedback, made the changes, and verified them."
+      }
+    }
+  ]
+}
+</script>
     
 </head>
 <body class="bg-paper text-ink">
@@ -200,7 +250,7 @@ a{ -webkit-tap-highlight-color: transparent; }
           <li>Your answers match your test: 12 or more testers, 14 continuous days, closed track.</li>
           <li>Someone else has read your answers and can follow them without knowing your app.</li>
         </ul>
-        <p>For model answers you can adapt to your own test, see our <a href="/blog/production-access-questionnaire-answers/">production access questionnaire answers</a>, and for the wider application our guide on <a href="/blog/how-to-write-a-good-production-access-application/">how to write a good production access application</a>. The official rules behind the test are covered in our <a href="/guides/google-play-12-testers-14-days-rule/">14-day rule guide</a>.</p>
+        <p>For model answers you can adapt to your own test, see our <a href="/blog/production-access-questionnaire-answers/">production access questionnaire answers</a> — sample answers for all 10 questions. The official rules behind the test are covered in our <a href="/guides/google-play-12-testers-14-days-rule/">14-day rule guide</a>.</p>
 
         <h2>Frequently asked questions</h2>
         <h3>What happens if my application is rejected?</h3>
@@ -208,7 +258,11 @@ a{ -webkit-tap-highlight-color: transparent; }
         <h3>Do I have to write the questionnaire myself if I hire a testing service?</h3>
         <p>You submit the application yourself, since it is your developer account. A good testing service hands you the evidence from your test — tester counts, feedback reports, fix confirmations — and templates based on submissions that passed, so you are not writing from a blank page.</p>
         <h3>How long does the review take?</h3>
-        <p>Google reviews the application after you submit it, and most developers hear back within a few days. Applying even a few hours early, or with vague answers, is a common and avoidable cause of delay or rejection.</p>
+        <p>Google states the review usually takes 7 days or less, though it can take longer. A review still in progress is not a rejection — monitor Play Console and your account email, and respond to anything Google asks for. Applying even a few hours early, or with vague answers, is a common and avoidable cause of delay or rejection.</p>
+        <h3>How long can each questionnaire answer be?</h3>
+        <p>Keep each answer short — the sample answers in our answers guide are all under 300 characters, and some developers report a limit near that figure. No universal current limit could be verified, so treat the character counter on your own form as the authority.</p>
+        <h3>Should I say that I used a paid testing service?</h3>
+        <p>Answer truthfully. No published guidance suggests naming a provider affects the outcome, and inventing channels you did not use is the bigger risk. Name the source, then say who set the test scenarios, read the feedback, made the changes, and verified them.</p>
 
       <div class="my-12 p-8 border-2 border-line rounded-2xl bg-papersoft text-center shadow-sm">
   <h3 class="font-display font-bold text-2xl !mt-0 mb-3">Tired of Console Configurations?</h3>

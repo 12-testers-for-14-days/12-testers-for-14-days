@@ -21,5 +21,6 @@ Last updated: 2026-12-07
 - [14-Day Rule Guide](https://12testers14days.pro/guides/google-play-12-testers-14-days-rule/)
 - [Testing Blog](https://12testers14days.pro/blog/)
 - [Production Access Questionnaire Answers](https://12testers14days.pro/blog/production-access-questionnaire-answers/): sample answers for all 10 questions
+- [How to Write the Google Play Production Access Questionnaire](https://12testers14days.pro/blog/how-to-write-the-google-play-production-access-questionnaire/): how to answer the questionnaire so Google approves your app
 - [Paid App Testing](https://12testers14days.pro/blog/paid-app-12-testers-free-redeem-code/): how to get 12 testers for a paid app
 - [Contact](https://12testers14days.pro/contact)
